@@ -1,0 +1,47 @@
+# 原始数据（太大，不提交）
+data/
+
+# 输出文件
+output_charts/
+文件结果表/
+
+# Claude Code
+.claude/
+
+# 归档文件
+archive.zip
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 配置文件（含凭据）
+config.py
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 临时图片
+局部截取_*.png
